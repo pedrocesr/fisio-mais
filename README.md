@@ -77,6 +77,10 @@ O projeto foi construído usando uma arquitetura moderna e escalável:
 <img width="243" height="362" alt="image" src="https://github.com/user-attachments/assets/b3957abe-c04a-43f0-ac39-934cdfbaa909" />
 <img width="315" height="374" alt="image" src="https://github.com/user-attachments/assets/bcc8b293-414e-42b2-9e92-d45fa5711df5" />
 
+### 6. **Banco de Dados**
+<img width="1591" height="879" alt="image" src="https://github.com/user-attachments/assets/56ee6661-ebb4-42e2-8fc2-7bf6dbcc530b" />
+<img width="1836" height="858" alt="image" src="https://github.com/user-attachments/assets/135ebdee-3647-4884-a787-7b923cd3a197" />
+
 
 
 ## 🚀 Como Executar
