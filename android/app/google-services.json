@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "602698928663",
+    "project_id": "meu-app-flutter-d13b1",
+    "storage_bucket": "meu-app-flutter-d13b1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602698928663:android:785520596a046a87278252",
+        "android_client_info": {
+          "package_name": "com.fisio_mais"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0B4-5ftyHIdZBypzGvLoSowqMOd39hNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602698928663:android:dba9596f29f8e767278252",
+        "android_client_info": {
+          "package_name": "com.fisio_mais_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0B4-5ftyHIdZBypzGvLoSowqMOd39hNc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

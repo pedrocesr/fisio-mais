@@ -1,0 +1,56 @@
+name: fisio_mais_app
+description: A modernized Flutter health app.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 🔹 UI & Navegação
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+  google_nav_bar: ^5.0.7
+  carousel_slider: ^5.1.1
+  introduction_screen: ^4.0.0
+  image_picker: ^1.1.2
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.3.2
+  intl: ^0.20.2
+
+  # 🚀 NOVO: Adicionado para vídeo embutido via WebView
+  webview_flutter: ^4.2.2
+
+  # 🔹 Firebase (Atualizei para versões mais recentes e compatíveis)
+  # A série 2.x.x do Firebase é mais estável com Dart 3.x e o SDK nativo atual.
+  # (Se já estiver usando v4.x.x, é bom manter, mas a série v2.x.x é mais comum para Flutter 3.x)
+  firebase_core: ^2.27.0     # ⚠️ ATUALIZAÇÃO RECOMENDADA
+  firebase_auth: ^4.2.5       # ⚠️ ATUALIZAÇÃO RECOMENDADA
+  cloud_firestore: ^4.15.6    # ⚠️ ATUALIZAÇÃO RECOMENDADA
+  firebase_database: ^10.4.7  # ⚠️ ATUALIZAÇÃO RECOMENDADA
+  firebase_storage: ^11.6.8   # ⚠️ ATUALIZAÇÃO RECOMENDADA
+
+  # 🔹 Ícones Extras
+  fluttericon: ^2.0.0
+  tabler_icons: ^2.5.0
+  typicons_flutter: ^0.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0       # ATUALIZAÇÃO RECOMENDADA
+  flutter_launcher_icons: ^0.14.1
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/appicon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
