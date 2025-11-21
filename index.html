@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <base href="/fisio-mais/">
+
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="A new Flutter project.">
+
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="health_app">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+
+    <link rel="icon" type="image/png" href="assets/logo.png"/>
+
+    <title>health_app</title>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-storage-compat.js"></script>
+
+    <link rel="manifest" href="manifest.json">
+
+    <script>
+        // The value below is injected by flutter build, do not touch.
+        const serviceWorkerVersion = "2881045909";
+    </script>
+
+    <script>
+        // SUAS CREDENCIAIS REAIS - PROJETO: meu-app-flutter-d13b1
+        const firebaseConfig = {
+          apiKey: "AIzaSyDWNzugwJuWu_Hu-D-UxEs4j99Y3jfBOgs",
+          authDomain: "meu-app-flutter-d13b1.firebaseapp.com",
+          projectId: "meu-app-flutter-d13b1",
+          storageBucket: "meu-app-flutter-d13b1.firebasestorage.app",
+          messagingSenderId: "602698928663",
+          appId: "1:602698928663:web:e672570f55f5549d278252",
+          measurementId: "G-5SEEXT5P85"
+        };
+
+        // Initialize Firebase
+        firebase.initializeApp(firebaseConfig);
+        console.log("🔥 Firebase configurado para: meu-app-flutter-d13b1");
+    </script>
+
+    <script src="flutter.js" defer></script>
+</head>
+<body>
+<script>
+    window.addEventListener('load', function(ev) {
+      // Download main.dart.js
+      _flutter.loader.loadEntrypoint({
+        serviceWorker: {
+          serviceWorkerVersion: serviceWorkerVersion,
+        }
+      }).then(function(engineInitializer) {
+        return engineInitializer.initializeEngine();
+      }).then(function(appRunner) {
+        return appRunner.runApp();
+      });
+    });
+</script>
+</body>
+</html>
